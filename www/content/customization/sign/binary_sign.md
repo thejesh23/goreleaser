@@ -40,7 +40,7 @@ binary_signs:
 
     # Path to the signature command
     #
-    # Default: 'gpg'.
+    # Default: the 'gpg.program' value from your git config, or 'gpg' if not set.
     cmd: gpg2
 
     # Command line arguments for the command
